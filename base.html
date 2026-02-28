@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mirror Archive</title>
+    <style>
+      body {
+        font-size: 1.1em;
+        margin: 0;
+        margin-top: 6em;
+        padding: 0;
+      }
+      table, th, td {
+        border: 0px;
+        border-collapse: collapse;
+      }
+      th + th, td + td {
+        padding: 6px 16px;
+      }
+      th, td {
+        text-align: left;
+        vertical-align: top;
+      }
+      h2, h3 {
+        margin-bottom: 0.4em;
+      }
+      footer {
+        margin-top: 1.5em;
+        font-size: 0.75em;
+      }
+      .container {
+        width: 80%;
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+      .details {
+        line-height: 1.8;
+      }
+      .subtitle {
+        font-style: italic;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h2>Mirror Archive</h2>
+      </header>
+      <main>
+        <div class="mirrorList">
+          <h3>Archive List</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Last Updated (UTC)</th>
+                <th>Sync Time</th>
+                <th>Source</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><a href="/archlinux">/archlinux</a></td>
+                <td>@@archlinux@@</td>
+                <td>rsync://mirror.constant.com/archlinux</td>
+              </tr>
+              <tr>
+                <td><a href="/debian">/debian</a></td>
+                <td>@@debian@@</td>
+                <td>rsync://mirrors.xtom.com/debian</td>
+              </tr>
+              <tr>
+                <td><a href="/debian-cd">/debian-cd</a></td>
+                <td>@@debian_cd@@</td>
+                <td>rsync://mirrors.xtom.com/debian-cd</td>
+              </tr>
+              <tr>
+                <td><a href="/fedora">/fedora</a></td>
+                <td>@@fedora@@</td>
+                <td>rsync://dl.fedoraproject.org/fedora-enchilada</td>
+              </tr>
+              <tr>
+                <td><a href="/rpmfusion">/rpmfusion</a></td>
+                <td>@@rpmfusion@@</td>
+                <td>rsync://download1.rpmfusion.org/rpmfusion</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="details">
+          <h3>Server Details</h3>
+          <strong>Location:</strong> Seoul, Korea<br>
+          <strong>Bandwidth:</strong> 1 Gbps ~ 100 Mbps<br>
+          <strong>Sync delay:</strong> ~ 4 hours <br>
+          <strong>Contact:</strong> <a href="">mirror[at]devpg[d0t]net</a><br>
+        </div>
+        <footer>
+          Maintained by Av from Korea <span style="font-size: 0.65em">🏳️‍🌈🏳️‍⚧️</span>
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>
